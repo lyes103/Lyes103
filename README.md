@@ -7,7 +7,7 @@
 
 - 🌱 I’m currently learning **Snowflake, Databricks**
 
-- 💬 Ask me about **SQL,Snowflake , BigData**
+- 💬 Ask me about **SQL, BigData**
 
 - 📫 How to reach me **pro.naitslimani.lyes.com**
 
