@@ -9,7 +9,7 @@
 
 - 💬 Ask me about **SQL,Snowflake , BigData**
 
-- 📫 How to reach me **takinait5@gmail.com**
+- 📫 How to reach me **pro.naitslimani.lyes.com**
 
 - 📄 Know about my experiences [https://drive.google.com/file/d/14rmnIo5BVCIPfyT8s8Z8FQOoYaPTf23K/view?usp=sharing](https://drive.google.com/file/d/14rmnIo5BVCIPfyT8s8Z8FQOoYaPTf23K/view?usp=sharing)
 
